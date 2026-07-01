@@ -30,11 +30,7 @@
 ## 🚀 Projects
 
 - 🚀 Student App Deployment using Jenkins
-- ☁️ AWS EC2 Website Deployment
-- 🐳 Docker CRUD Application
-- ⚙️ Jenkins + SonarQube Pipeline
-- 🌍 Terraform Infrastructure
-- ☸️ Kubernetes Deployment
+- ☁️ AWS EC2 Website Deployment 
 
 ---
 
