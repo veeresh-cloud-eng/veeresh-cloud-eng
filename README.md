@@ -55,7 +55,7 @@
 ## 📫 Connect with Me
 
 - 📧 Email: **veereshdhotre17@gmail.com**
-- 💼 LinkedIn: *(Add your LinkedIn profile link here)*
+- 💼 LinkedIn: *(www.linkedin.com/in/veeresh-dhotre-990889292)*
 
 ---
 
