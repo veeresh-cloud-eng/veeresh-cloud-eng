@@ -1,39 +1,68 @@
-# Hi, I'm Veeresh 👋
+<h1 align="center">Hi 👋, I'm Veeresh Dhotre</h1>
+<h3 align="center">AWS Cloud & DevOps Engineer | BBA (CA) Graduate</h3>
 
-## AWS Cloud & DevOps Engineer
+<p align="center">
+  Passionate about Cloud Computing, DevOps, Automation and Infrastructure as Code.
+</p>
 
-🎓 BBA (Computer Applications)
+---
 
-## Skills
-- AWS
-- Linux
-- Git & GitHub
-- Docker
-- Jenkins
-- Terraform
-- Kubernetes
-- Bash Scripting
+## 🚀 About Me
 
-## Projects
-- Student App Deployment using Jenkins
-- SonarQube CI/CD Pipeline
-- Docker CRUD Application
-- Kubernetes Deployment
+- 🌱 Currently learning **Kubernetes & Advanced DevOps**
+- ☁️ Interested in **AWS Cloud Engineering**
+- 🔭 Working on **Cloud & DevOps Projects**
+- 💼 Looking for **Cloud / DevOps Engineer** opportunities
+- 📍 Pune, Maharashtra, India
 
-📧 Email: veereshdhotre17@gmail.com
-📍 Pune, Maharashtra
+---
 
-<!--
-**veeresh-cloud-eng/veeresh-cloud-eng** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## 🛠️ Skills & Technologies
 
-Here are some ideas to get you started:
+<p align="left">
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<img src="https://skillicons.dev/icons?i=aws,linux,docker,jenkins,terraform,kubernetes,bash,git,github,vscode" />
+
+</p>
+
+---
+
+## 🚀 Projects
+
+- 🚀 Student App Deployment using Jenkins
+- ☁️ AWS EC2 Website Deployment
+- 🐳 Docker CRUD Application
+- ⚙️ Jenkins + SonarQube Pipeline
+- 🌍 Terraform Infrastructure
+- ☸️ Kubernetes Deployment
+
+---
+
+## 📊 GitHub Stats
+
+<p align="center">
+
+<img src="https://github-readme-stats.vercel.app/api?username=veeresh-cloud-eng&show_icons=true&theme=tokyonight" />
+
+<br>
+
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=veeresh-cloud-eng&theme=tokyonight" />
+
+<br>
+
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=veeresh-cloud-eng&layout=compact&theme=tokyonight" />
+
+</p>
+
+---
+
+## 📫 Connect with Me
+
+- 📧 Email: **veereshdhotre17@gmail.com**
+- 💼 LinkedIn: *(Add your LinkedIn profile link here)*
+
+---
+
+## ⚡ Fun Fact
+
+> "Automating today for a smarter tomorrow."
